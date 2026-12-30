@@ -2,7 +2,8 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'LumeBridge',
-  description: 'Fast, native Salesforce development for JetBrains IDEs (IntelliJ IDEA & WebStorm)',
+  titleTemplate: ':title — LumeBridge',
+  description: 'A Salesforce plugin for IntelliJ IDEA and WebStorm — supporting both SFDX source format and classic Metadata API projects.',
   lang: 'en-US',
   cleanUrls: true,
   head: [
@@ -12,6 +13,9 @@ export default defineConfig({
   themeConfig: {
     logo: '/logo.svg',
     siteTitle: 'LumeBridge',
+    outline: {
+      level: [2, 3]
+    },
     nav: [
       { text: 'Guide', link: '/guide/getting-started' },
       { text: 'FAQ', link: '/guide/faq-troubleshooting' },
@@ -36,7 +40,7 @@ export default defineConfig({
       { icon: 'github', link: 'https://github.com/lumebridge/lumebridge-docs' }
     ],
     footer: {
-      message: 'Support: <a href="mailto:support@lumebridge.dev">support@lumebridge.dev</a> · LumeBridge is an independent project and is not affiliated with Salesforce.',
+      message: 'Support & security reports: <a href="mailto:support@lumebridge.dev">support@lumebridge.dev</a> · LumeBridge is an independent project and is not affiliated with Salesforce.',
       copyright: '© LumeBridge'
     }
   }
