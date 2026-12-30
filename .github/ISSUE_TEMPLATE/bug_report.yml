@@ -1,0 +1,66 @@
+name: Bug report
+description: Report a bug in LumeBridge
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy reminder:** Never paste Salesforce access tokens, session URLs, real org usernames, Org IDs, or confidential company data.
+
+  - type: textarea
+    id: issue
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug and what you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Steps to reproduce the issue (include whether the project is SFDX source format or Metadata API format).
+    validations:
+      required: true
+
+  - type: input
+    id: ide
+    attributes:
+      label: IDE name and version
+      placeholder: IntelliJ IDEA 2026.2 / WebStorm 2026.2
+    validations:
+      required: true
+
+  - type: input
+    id: plugin_version
+    attributes:
+      label: LumeBridge version
+      placeholder: 1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: cli_version
+    attributes:
+      label: Salesforce CLI (`sf`) version
+      placeholder: sf --version output
+    validations:
+      required: false
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows
+        - macOS
+        - Linux
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log output or diagnostics
+      description: |
+        Paste relevant lines from `idea.log` or the sanitized report from **Tools → LumeBridge → Collect LumeBridge Diagnostics**.
+        Double-check that no org usernames, Org IDs, access tokens, session URLs, or private company data are included.
+      render: shell

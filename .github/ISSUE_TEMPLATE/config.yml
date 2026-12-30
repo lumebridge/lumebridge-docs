@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://lumebridge.dev
+    about: Read the LumeBridge User Guide and FAQ before opening an issue.
+  - name: Email Support
+    url: mailto:support@lumebridge.dev
+    about: Contact LumeBridge support for private or security-related questions.

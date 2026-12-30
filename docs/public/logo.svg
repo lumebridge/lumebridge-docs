@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="night" x2=".75" y2="1">
+      <stop stop-color="#172B50"/>
+      <stop offset=".6" stop-color="#0B1231"/>
+      <stop offset="1" stop-color="#201744"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.45" cy="0.5" r=".38">
+      <stop stop-color="#457CFF" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#3658FA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="9" y1="8" x2="29" y2="28">
+      <stop stop-color="#55FFE5"/>
+      <stop offset=".52" stop-color="#28ABFF"/>
+      <stop offset="1" stop-color="#A46BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="10" fill="url(#night)"/>
+  <rect width="40" height="40" rx="10" fill="url(#halo)"/>
+  <path d="M7.5 10V30H26C35 30 35 20 26 20H18V10H25C33 10 33 20 25 20M18 20V30" stroke="url(#beam)" fill="none" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
