@@ -13,7 +13,7 @@ LumeBridge provides native editor support without requiring Java or JavaScript p
 | **LWC** (JS / HTML / CSS) | IDE built-in | Native (`@salesforce/*`, `c-*`, SLDS) | Native (incl. LWC → Apex `@AuraEnabled`, no LSP needed) | — |
 | **Aura** (`.cmp`, `.app`, `.evt`, etc.) | Native | Native template completion | Native bundle & Apex controller | — |
 | **Visualforce** (`.page`, `.component`) | Native | — | — | — |
-| **Metadata XML** (`-meta.xml`, etc.) | Platform XML | Platform XML | Visual preview tabs (Flows, FlexiPages, Profiles, PermSets) | Platform XML |
+| **Metadata XML** (`-meta.xml`, etc.) | Platform XML | Platform XML | — | Platform XML |
 
 Key editor capabilities:
 - **Dynamic SOQL:** highlighting and hover docs support string literals and `+`-concatenated string literals inside `Database.query` / `getQueryLocator` / `countQuery` (string variables are not evaluated).
